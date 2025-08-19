@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<Configuration> 
+    <MappedFolders> 
+        <MappedFolder> 
+            <HostFolder>C:\Users\richard\safe-bin\test\..</HostFolder> 
+            <SandboxFolder>C:\safe-bin</SandboxFolder> 
+            <ReadOnly>true</ReadOnly> 
+        </MappedFolder> 
+        <MappedFolder> 
+            <HostFolder>C:\Users\richard\safe-bin\test\</HostFolder> 
+            <SandboxFolder>C:\safe-bin-test</SandboxFolder> 
+            <ReadOnly>true</ReadOnly> 
+        </MappedFolder> 
+    </MappedFolders> 
+ 
+    <LogonCommand> 
+        <Command>cmd /c "start /MAX powershell -NoExit -ExecutionPolicy Bypass -File C:\safe-bin-test\SandboxStartup-Interactive.ps1"</Command> 
+    </LogonCommand> 
+</Configuration> 

@@ -1,0 +1,12 @@
+<Configuration>
+    <MappedFolders>
+        <MappedFolder>
+            <HostFolder>C:\Users\richard\safe-bin</HostFolder>
+            <SandboxFolder>C:\safe-bin</SandboxFolder>
+            <ReadOnly>true</ReadOnly>
+        </MappedFolder>
+    </MappedFolders>
+    <LogonCommand>
+        <Command>cmd /c "cd C:\safe-bin\test && RunTests.bat"</Command>
+    </LogonCommand>
+</Configuration>
